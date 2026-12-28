@@ -1,13 +1,8 @@
-result = []
-for num in range (1000,3001):
-    temp = num
-    flag = True
-    while temp > 0:
-        digit = temp % 10 
-        if digit % 2 == 0:
-            flag = False
-            break
-        temp //= 10
-    if flag == True:
-        result.append(num)
-print(result)  
+def add(a,b):
+    return a+b
+def div(a,b):
+    return a//b
+# multiply number
+def mult(a,b):
+    return a*b
+
